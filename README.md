@@ -7,7 +7,7 @@ Primero se estudia con un mapa autoorganizado (SOM) si las dos clases se separan
 - **Autora:** _Claudia García Navas_
 - **Asignatura:** Aprendizaje Automático
 - **Universidad:** Universidad Francisco de Vitoria (UFV)
-- **Curso:** 3.º de carrera, curso académico _[2026/2027]_
+- **Curso:** 3.º de carrera, curso académico 2026/2027
 
 ### Hipótesis de trabajo (H1)
 
@@ -40,7 +40,7 @@ Es decir, se estudia si un modelo capaz de aprender relaciones no lineales puede
 
 ### Licencia
 
-Los datos se distribuyen bajo licencia **Creative Commons CC0** (dominio público), como el resto de los datos del CERN Open Data Portal. Aun así, se debe citar la fuente (ver [Referencias](#9-referencias)).
+Los datos se distribuyen bajo licencia **Creative Commons CC0** (dominio público), como el resto de los datos del CERN Open Data Portal. Aun así, se debe citar la fuente (ver [Referencias](#8-referencias)).
 
 ### Notas clave sobre los datos
 
@@ -155,15 +155,6 @@ Los cuadernos se ejecutan **en orden, de 1 a 4**:
 - **Regresión logística:** solver `newton-cholesky`, determinista.
 - **MLP:** `tf.keras.utils.set_random_seed(semilla)` en cada red. Cada configuración se entrena con **tres semillas: 42, 7 y 2026**, y se compara la media y la desviación típica de la AMS.
 - **Algoritmo genético:** `keras.utils.set_random_seed(42)` (fija también `random` y NumPy) y semilla 42 en cada MLP evaluado.
-
-### Tiempo de ejecución y hardware
-
-- `1_EDA.ipynb`: pocos minutos. Lo más lento es cargar el CSV y dibujar las figuras.
-- `2_SOM.ipynb`: el entrenamiento es un bucle en Python puro (5 épocas × 250 000 eventos, para dos mapas: PRI y PRI + DER). _[Tiempo aproximado: pendiente de medir]_.
-- `3_MLP_RegresiónLogistica.ipynb`: la regresión logística tarda segundos. Cada época de un MLP tarda ~1 s en CPU (391 lotes de 512 eventos); el barrido completo (5 arquitecturas × 2 conjuntos × 3 semillas, hasta 100 épocas con parada temprana) más las pruebas de *dropout* lleva _[pendiente de medir]_.
-- `4_AlgoritmoGenetico.ipynb`: cada cromosoma entrena un MLP (32, 16) de hasta 15 épocas; con 30 individuos y 8 generaciones se han evaluado 148 cromosomas distintos (los repetidos salen de la caché). _[Tiempo aproximado: pendiente de medir]_.
-- **No hace falta GPU.** Todo se ha ejecutado en CPU.
-
 
 
 ## 5. Metodología resumida
@@ -300,7 +291,7 @@ Tres de ellas son ángulos azimutales φ, que ya tenían coeficientes casi nulos
 
 ## 7. Uso de IA
 
-De acuerdo con la sección de uso ético de la IA de la asignatura, declaro que he usado herramientas de inteligencia artificial generativa como apoyo durante el proyecto: para resolver dudas conceptuales, revisar código erróneo, preparar visualizaciones y redactar la documentación. Todas las decisiones de diseño, el análisis de los resultados y las conclusiones son míos, y he revisado y entendido todo el código del repositorio. _[Modelo: Claude Opus 5.5 Medio]_.
+De acuerdo con la sección de uso ético de la IA de la asignatura, declaro que he usado herramientas de inteligencia artificial generativa como apoyo durante el proyecto: para resolver dudas conceptuales, revisar código erróneo, preparar visualizaciones y redactar la documentación. Todas las decisiones de diseño, el análisis de los resultados y las conclusiones son míos, y he revisado y entendido todo el código del repositorio. Modelo: Claude Opus 5.5 Medio.
 
 
 
