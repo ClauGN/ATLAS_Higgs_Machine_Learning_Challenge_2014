@@ -291,7 +291,7 @@ Tres de ellas son ángulos azimutales φ, que ya tenían coeficientes casi nulos
 
 ## 7. Uso de IA
 
-De acuerdo con la sección de uso ético de la IA de la asignatura, declaro que he usado herramientas de inteligencia artificial generativa como apoyo durante el proyecto: para resolver dudas conceptuales, revisar código erróneo, preparar visualizaciones y redactar la documentación. Todas las decisiones de diseño, el análisis de los resultados y las conclusiones son míos, y he revisado y entendido todo el código del repositorio. Modelo: Claude Opus 5.5 Medio.
+De acuerdo con la sección de uso ético de la IA de la asignatura, declaro que he usado herramientas de inteligencia artificial generativa como apoyo durante el proyecto: para resolver dudas conceptuales, revisar código erróneo y preparar visualizaciones. Todas las decisiones de diseño, el análisis de los resultados y las conclusiones son creación de la autora, y se ha revisado y entendido todo el código del repositorio. Modelo: Claude Opus 5.5 Medio.
 
 
 
